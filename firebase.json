@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ideate-store",
+          "appId": "1:1013411116302:android:10075aa9b8b599c349d35f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ideate-store",
+          "configurations": {
+            "android": "1:1013411116302:android:10075aa9b8b599c349d35f",
+            "ios": "1:1013411116302:ios:744627b8f47df00949d35f",
+            "macos": "1:1013411116302:ios:744627b8f47df00949d35f",
+            "web": "1:1013411116302:web:f6ced310c463e11549d35f",
+            "windows": "1:1013411116302:web:41a702b2a647164649d35f"
+          }
+        }
+      }
+    }
+  }
+}

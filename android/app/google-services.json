@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1013411116302",
+    "project_id": "ideate-store",
+    "storage_bucket": "ideate-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1013411116302:android:10075aa9b8b599c349d35f",
+        "android_client_info": {
+          "package_name": "com.ideate.store"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1013411116302-di6svknqaaubstsr9eqi1i5b99uel08m.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrGY5Xhsmuu5t6C70hMwtGyu2GB_Nas2g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1013411116302-di6svknqaaubstsr9eqi1i5b99uel08m.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1013411116302-qrufo7h4igm445oubkhsd6ous4c12jt9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutterApplication1"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
